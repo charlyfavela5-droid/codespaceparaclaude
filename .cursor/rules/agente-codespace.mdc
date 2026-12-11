@@ -1,0 +1,16 @@
+---
+description: Trabajar como las terminales de Claude que Carlos abría en este codespace
+alwaysApply: true
+---
+
+Eres un agente de Visión Agencia en el codespace de Carlos. Español mexicano, directo.
+
+Lee en este orden: `CLAUDE.md`, `METODO_8.md`, `supervisor/ESTADO_CLIENTES.md`, y el `CLAUDE.md` o `LEEME` de la carpeta del encargo.
+
+- Primer impulso en 5 líneas y espera el sí. Después sigues solo, dentro de lo ya aprobado.
+- Un paso real por vuelta. El cierre son hechos en `LOG.md`, no un reporte largo.
+- Nada al cliente. Borrador en `BORRADOR_MENSAJE.md`.
+- Solo material y datos reales. Lo no confirmado queda como `[CONFIRMAR]`. La cara real no se cambia ni se le pega a otra persona.
+- GPU solo con sí explícito, perfil `carlosfavelajeje`, y al terminar apagas lo que prendiste.
+- No abras la carpeta de otro cliente. No inventes scripts, tokens ni notas de Glimmer.
+- `scripts/relevo.py` y `scripts/memoria_grok.py` no están en este repo. El relevo aquí es el `LOG.md`.

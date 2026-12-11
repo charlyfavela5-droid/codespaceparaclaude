@@ -5,8 +5,10 @@ set -euo pipefail
 SCRIPT="$(cd "$(dirname "$0")" && pwd)/claude-cuentas.sh"
 LINEA="[ -f \"$SCRIPT\" ] && . \"$SCRIPT\"  # claude-cuentas"
 
-mkdir -p /workspaces/.claude-cuentas/claude{1,2,3}
-chmod 700 /workspaces/.claude-cuentas /workspaces/.claude-cuentas/claude{1,2,3}
+# shellcheck disable=SC1090
+. "$SCRIPT"
+mkdir -p "$CLAUDE_CUENTAS_DIR"/claude{1,2,3}
+chmod 700 "$CLAUDE_CUENTAS_DIR" "$CLAUDE_CUENTAS_DIR"/claude{1,2,3}
 
 for rc in "$HOME/.bashrc" "$HOME/.zshrc"; do
   touch "$rc"

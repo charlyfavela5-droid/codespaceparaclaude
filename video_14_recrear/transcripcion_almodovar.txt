@@ -1,0 +1,1 @@
+../una_cosa_director/fuentes/transcripcion_almodovar.txt

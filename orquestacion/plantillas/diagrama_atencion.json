@@ -1,0 +1,20 @@
+{
+  "dueno": "{{slug}}",
+  "aprobado": false,
+  "responde_solo": [
+    "acuse de recibido de fotos, videos o datos",
+    "en qué va su pieza (lee estado_cliente.json)",
+    "dudas de precio: $500 al mes; la pauta de Facebook es aparte"
+  ],
+  "pide_al_cliente": [],
+  "escala_a_carlos": [
+    "pide cambiar la oferta o el precio",
+    "reclamo o molestia",
+    "pide pieza nueva fuera del impulso aprobado",
+    "cualquier cosa de pagos o depósitos",
+    "no hay respuesta segura en este diagrama"
+  ],
+  "palabras_escalar": null,
+  "tiempo_max_respuesta_seg": 2,
+  "voz": {"usar_nota_de_voz": false, "voz_asignada": null}
+}

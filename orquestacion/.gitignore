@@ -1,0 +1,10 @@
+# Datos de clientes: se quedan en el codespace, nunca en este repo público.
+clientes/*
+!clientes/.gitkeep
+CUBETAS.md
+cubetas.json
+entradas/*.csv
+entradas/*.json
+entradas/audios/*
+!entradas/audios/.gitkeep
+slack/slack_vision.env
