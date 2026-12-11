@@ -3,7 +3,15 @@
 # La carpeta vive en /workspaces, que persiste aunque el Codespace se detenga o se reconstruya.
 # Este archivo se carga desde ~/.bashrc y ~/.zshrc (lo instala scripts/instalar-cuentas.sh).
 
-export CLAUDE_CUENTAS_DIR="${CLAUDE_CUENTAS_DIR:-/workspaces/.claude-cuentas}"
+# En el Codespace persiste en /workspaces. En un agente de nube, en el home, fuera del repo.
+if [ -z "${CLAUDE_CUENTAS_DIR:-}" ]; then
+  if [ -d /workspaces ]; then
+    CLAUDE_CUENTAS_DIR=/workspaces/.claude-cuentas
+  else
+    CLAUDE_CUENTAS_DIR="${HOME}/.claude-cuentas"
+  fi
+fi
+export CLAUDE_CUENTAS_DIR
 
 _claude_cuenta() {
   local n="$1"; shift

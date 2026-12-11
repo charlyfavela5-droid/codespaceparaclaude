@@ -1,0 +1,23 @@
+---
+description: Qué se borra, qué no se sube a git y cómo se apaga lo que el agente prendió
+alwaysApply: true
+---
+
+Este repo es público. La limpieza es parte del encargo, no un extra.
+
+## No se sube
+- Logins y llaves: `.credentials.json`, `.claude-cuentas/`, `.claude/settings.local.json`, `.env`, `tokenmodal`, `Tokenbuenowaapi`, `slack_vision.env`.
+- Datos de gente: chats, teléfonos, audios, CSV de `orquestacion/entradas/`, `CUBETAS.md`, carpetas `orquestacion/clientes/<slug>/`.
+- Basura de la vuelta: `tmp/`, `venv/`, `__pycache__/`, hojas y videos de prueba que no sean el mejor de la ronda.
+- Video o audio nuevo solo si vive en `paquete_metodo_rafael/ref/`, `paquete_metodo_rafael/mejores/` o `una_cosa_director/`, y Carlos lo quiere en el repo. El material que ya está ahí se queda.
+
+## Sí se queda
+- `LOG.md`, la hoja, el método, `mejores/MEJOR_*` y el material de `ref/` que ya está en el repo.
+- No borres eso, ni un volumen de Modal, ni una app que tú no hayas levantado, sin el sí de Carlos.
+
+## Al cerrar
+1. Vacía `tmp/`.
+2. Corre `bash scripts/limpiar.sh`. Si marca un secreto o un medio que no debe subirse, no hagas el commit.
+3. Si usaste Modal: `modal app stop -y <app-que-tu-levantaste>`, luego `modal container list` y reporta el costo con `modal billing report`. Deben quedar 0 contenedores tuyos.
+4. No pares `vision-i2v-wan22`, `glimmer-chat` ni apps `glimmer-r*`.
+5. No imprimas tokens en el chat ni en el LOG.

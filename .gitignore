@@ -2,3 +2,16 @@
 .claude-cuentas/
 .credentials.json
 .claude/settings.local.json
+tokenmodal
+Tokenbuenowaapi
+.env
+**/.env
+**/.env.*
+
+# Basura de la vuelta
+tmp/*
+!tmp/.gitkeep
+venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
